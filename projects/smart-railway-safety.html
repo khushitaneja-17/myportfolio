@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Railway Safety System | Khushi</title>
+    <meta name="description" content="Smart Railway Safety System case study using Arduino Uno, ultrasonic sensors, vibration sensors, safety zones, gate automation, and alert systems for low-cost railway safety." />
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <script src="../assets/js/main.js" defer></script>
+  </head>
+  <body data-page="projects">
+    <header class="site-header">
+      <div class="container navbar">
+        <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span>KHUSHI</a>
+        <ul class="nav-links" id="navMenu">
+          <li><a href="../index.html" data-page="home">Home</a></li>
+          <li><a href="../about.html" data-page="about">About</a></li>
+          <li><a href="../projects.html" data-page="projects">Projects</a></li>
+          <li><a href="../skills.html" data-page="skills">Skills</a></li>
+          <li><a href="../experience.html" data-page="experience">Experience</a></li>
+          <li><a href="../certificates.html" data-page="certificates">Certificates</a></li>
+          <li><a href="../achievements.html" data-page="achievements">Achievements</a></li>
+          <li><a href="../contact.html" data-page="contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a class="btn-outline" href="../assets/images/resume/resume-main.jpeg" target="_blank" rel="noreferrer">Resume</a>
+          <a class="icon-btn" href="https://github.com/khushitaneja-17" target="_blank" rel="noreferrer" aria-label="GitHub">GH</a>
+          <a class="icon-btn" href="https://www.linkedin.com/in/khushi-taneja-67ba48377/" target="_blank" rel="noreferrer" aria-label="LinkedIn">IN</a>
+          <button class="mobile-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container section project-detail-wrap">
+      <section class="project-detail-hero">
+        <div>
+          <p class="eyebrow">Project 03</p>
+          <div class="meta">March 2026</div>
+          <h1>Smart Railway Safety System</h1>
+          <p>A low-cost railway crossing safety project that detects approaching trains, monitors movement and distance, and triggers automated safety alerts and gate responses.</p>
+          <div class="tech-tags">
+            <span>Arduino Uno</span>
+            <span>HC-SR04</span>
+            <span>Vibration Sensors</span>
+            <span>Servo Gate</span>
+            <span>LED</span>
+            <span>Buzzer</span>
+          </div>
+        </div>
+        <div class="project-hero-image" aria-label="Smart Railway Safety System hardware illustration" style="background: url('../assets/images/projects/smart-railway-safety/hero.png') center/cover no-repeat;"></div>
+      </section>
+
+      <section class="case-section">
+        <h3>01 — Overview</h3>
+        <p>The Smart Railway Safety System is designed as a low-cost safety solution for unmanned or rural railway crossings. It uses sensor-based detection and automated response logic to monitor train movement and initiate safer crossing control.</p>
+      </section>
+
+      <section class="case-section">
+        <h3>02 — Problem</h3>
+        <p>Railway crossings, especially in less monitored or rural locations, require practical safety measures that can detect incoming trains and reduce risk during crossing operations.</p>
+      </section>
+
+      <section class="case-section">
+        <h3>03 — Proposed Solution</h3>
+        <p>The system uses ultrasonic sensors and vibration sensors to detect train presence, measure distance, and calculate movement-based speed using distance-over-time data. This information is used to determine whether the crossing state is safe, warning, or danger.</p>
+      </section>
+
+      <section class="case-section">
+        <h3>04 — System Architecture</h3>
+        <p>The core architecture combines sensing hardware, microcontroller processing, and actuator control. Sensors collect data, the Arduino Uno processes it, and the gate, LEDs, and buzzer respond based on defined thresholds and logic.</p>
+      </section>
+
+      <section class="case-section">
+        <h3>05 — Hardware</h3>
+        <ul>
+          <li>Arduino Uno</li>
+          <li>HC-SR04 ultrasonic sensors</li>
+          <li>Vibration sensors</li>
+          <li>Servo gate actuator</li>
+          <li>LED indicators</li>
+          <li>Buzzer alert system</li>
+        </ul>
+      </section>
+
+      <section class="case-section">
+        <h3>06 — Working</h3>
+        <p>The system continuously monitors train distance and movement. As the train approaches, the distance data is used to classify the danger level. Based on the monitored state, the system activates appropriate warning and safety actions.</p>
+      </section>
+
+      <section class="case-section">
+        <h3>07 — Safety Zones</h3>
+        <ul>
+          <li>Safe</li>
+          <li>Warning</li>
+          <li>Danger</li>
+        </ul>
+      </section>
+
+      <section class="case-section">
+        <h3>08 — Implementation</h3>
+        <p>The implementation integrates sensor-based detection with gate control and alert mechanisms to create a responsive warning system that acts automatically during train approach.</p>
+      </section>
+
+      <section class="case-section">
+        <h3>09 — Results</h3>
+        <p>The system demonstrates a practical, low-cost safety concept for railway crossings and shows how embedded systems can be used to improve public safety in real environments.</p>
+      </section>
+
+      <section class="case-section">
+        <h3>10 — Future Scope</h3>
+        <p>Future improvements could expand the system with more advanced sensing, remote monitoring, data logging, or integration into broader railway safety infrastructure.</p>
+      </section>
+
+      <section class="case-section">
+        <h3>11 — Technical Breakdown</h3>
+        <p>Key technical logic included train detection, distance monitoring, speed calculation based on time difference, and classification into safety states. The combination of sensors and actuator control was used to create a real-time, hardware-based warning and gate operating system.</p>
+      </section>
+
+      <section class="case-section">
+        <h3>12 — Simulation</h3>
+        <p>The system logic was also modeled in an interactive simulation to visualize train distance, safety zones, gate movement, and warning states in real time.</p>
+        <div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 12px;">
+          <a class="btn" href="../smart_railway_safety_simulation_v2%20(5).html" target="_blank" rel="noreferrer">Open Simulation</a>
+        </div>
+        <iframe src="../smart_railway_safety_simulation_v2%20(5).html" title="Smart Railway Safety simulation" style="width: 100%; min-height: 720px; margin-top: 18px; border: 1px solid var(--line); border-radius: 18px; background: #0b0f12;"></iframe>
+      </section>
+
+      <section class="case-section">
+        <h3>13 — Gallery</h3>
+        <div class="gallery-grid">
+          <div class="gallery-box" style="background: url('../assets/images/projects/smart-railway-safety/gallery-1.png') center/cover no-repeat;"></div>
+          <div class="gallery-box" style="background: url('../assets/images/projects/smart-railway-safety/gallery-2.png') center/cover no-repeat;"></div>
+          <div class="gallery-box" style="background: url('../assets/images/projects/smart-railway-safety/gallery-3.png') center/cover no-repeat;"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <div class="brand"><span class="brand-mark" aria-hidden="true"></span>KHUSHI</div>
+        <div class="footer-links">
+          <a href="https://github.com/khushitaneja-17" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/khushi-taneja-67ba48377/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="mailto:khushitaneja@gamil.com">Email</a>
+        </div>
+        <div class="footer-copy">Built with curiosity, code &amp; a lot of learning.</div>
+        <div class="footer-copy">© <span id="siteYear"></span></div>
+      </div>
+    </footer>
+  </body>
+</html>
